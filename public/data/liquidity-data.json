@@ -1,39 +1,39 @@
 {
   "latest_snapshot": {
     "SOFR": {
-      "date": "2026-12-01",
-      "value": 4.03
+      "date": "2026-12-02",
+      "value": 4.02
     },
     "IORB": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "value": 3.9
     },
     "TGA": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "value": 902038.0
     },
     "RESERVES": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "value": 2963667.0
     },
     "SRF": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "value": 4.0
     },
     "ON_RRP": {
-      "date": "2026-12-01",
-      "value": 0.242
+      "date": "2026-12-02",
+      "value": 0.876
     },
     "TOTAL_ASSETS": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "value": 6732.044
     },
     "SPREAD_SOFR_IORB": {
-      "date": "2026-12-01",
-      "value": 0.13
+      "date": "2026-12-02",
+      "value": 0.12
     }
   },
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "history": [
     {
       "date": "2021-07-28",
@@ -21506,14 +21506,25 @@
     },
     {
       "date": "2026-12-01",
-      "SOFR": 4.03,
+      "SOFR": 4.02,
       "IORB": 3.9,
       "TGA": 902038.0,
       "RESERVES": 2963667.0,
       "SRF": 4.0,
-      "ON_RRP": 0.242,
+      "ON_RRP": 0.57,
       "TOTAL_ASSETS": 6732.044,
-      "SPREAD_SOFR_IORB": 0.13
+      "SPREAD_SOFR_IORB": 0.12
+    },
+    {
+      "date": "2026-12-02",
+      "SOFR": 4.02,
+      "IORB": 3.9,
+      "TGA": 902038.0,
+      "RESERVES": 2963667.0,
+      "SRF": 4.0,
+      "ON_RRP": 0.876,
+      "TOTAL_ASSETS": 6732.044,
+      "SPREAD_SOFR_IORB": 0.12
     }
   ]
 }
