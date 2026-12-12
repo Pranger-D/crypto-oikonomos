@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-11T07:27:32.990596",
+  "lastUpdated": "2026-12-12T07:23:40.729752",
   "metadata": {
     "startDate": "2013-04-28",
-    "endDate": "2026-12-11",
-    "totalDays": 4970,
+    "endDate": "2026-12-12",
+    "totalDays": 4971,
     "dataSource": {
       "btc": "CoinGecko (historical BTC price & market cap)",
       "macro": "investpy (Investing.com)",
@@ -24861,6 +24861,11 @@
       "date": "2026-12-11",
       "btc": 46839,
       "btc_dominance": 54.2
+    },
+    {
+      "date": "2026-12-12",
+      "btc": 47664,
+      "btc_dominance": 54.4
     }
   ],
   "macroIndicators": {
